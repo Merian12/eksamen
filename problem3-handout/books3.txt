@@ -1,0 +1,6 @@
+5
+printed,Stories of Your Life and Others,Tor Books,2002,333
+e-book,The King of Elfland's Daughter,G. P. Putnam's Sons,1924,1.6
+e-book,Kongens Fald,Gyldendal,1903,2.2
+printed,Dune,Chilton Books,1965,412
+printed,No Country for Old Men,Alfred A. Knopf,2005,320
